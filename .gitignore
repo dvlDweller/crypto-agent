@@ -1,0 +1,14 @@
+# Secrets & local env
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Runtime state (alert dedup caches)
+.state/
+
+# Logs & Windows junk
+*.log
+nul

@@ -1,0 +1,514 @@
+{
+  "_comment": "Curated airdrop candidates scored by the 7-metric rubric in airdrop_scorer.py. Attributes reflect public info as of mid-2026 — VERIFY before grinding. Edit freely: add projects, flip flags, adjust raised_usd / backers.",
+  "candidates": [
+    {
+      "name": "Monad",
+      "sector": "L1 / infra",
+      "stage": "testnet",
+      "grind_type": [
+        "testnet",
+        "points"
+      ],
+      "raised_usd": 244000000,
+      "backers": [
+        "paradigm",
+        "dragonfly",
+        "binance labs"
+      ],
+      "no_token": true,
+      "mainnet_live": false,
+      "real_users": true,
+      "points_program": true,
+      "active_team": true,
+      "defillama_slug": null,
+      "notes": "High-profile parallelized EVM L1, huge testnet activity, no token.",
+      "website": "https://monad.xyz",
+      "airdrop_url": "https://monad.xyz"
+    },
+    {
+      "name": "Berachain",
+      "sector": "L1 / DeFi",
+      "stage": "mainnet",
+      "grind_type": [
+        "onchain",
+        "stake",
+        "points"
+      ],
+      "raised_usd": 142000000,
+      "backers": [
+        "polychain capital",
+        "binance labs",
+        "brevan howard"
+      ],
+      "no_token": false,
+      "mainnet_live": true,
+      "real_users": true,
+      "points_program": false,
+      "active_team": true,
+      "defillama_slug": "berachain",
+      "notes": "Token launched (BERA) — retroactive already done; monitor new seasons only.",
+      "website": "https://berachain.com",
+      "airdrop_url": "https://berachain.com/boya"
+    },
+    {
+      "name": "EigenLayer",
+      "sector": "restaking",
+      "stage": "mainnet",
+      "grind_type": [
+        "stake",
+        "points"
+      ],
+      "raised_usd": 171000000,
+      "backers": [
+        "a16z",
+        "polychain capital",
+        "coinbase ventures"
+      ],
+      "no_token": false,
+      "mainnet_live": true,
+      "real_users": true,
+      "points_program": true,
+      "active_team": true,
+      "defillama_slug": "eigenlayer",
+      "notes": "EIGEN live; Season 2/3 points programs still active — watch for further allocations.",
+      "website": "https://eigenlayer.xyz",
+      "airdrop_url": "https://points.eigenlayer.xyz"
+    },
+    {
+      "name": "Grass",
+      "sector": "DePIN",
+      "stage": "mainnet",
+      "grind_type": [
+        "onchain",
+        "points",
+        "extension"
+      ],
+      "raised_usd": 45000000,
+      "backers": [
+        "polychain capital",
+        "multicoin capital",
+        "dragonfly"
+      ],
+      "no_token": false,
+      "mainnet_live": true,
+      "real_users": true,
+      "points_program": true,
+      "active_team": true,
+      "defillama_slug": null,
+      "notes": "GRASS live (first drop done). Stage 2 points accruing — likely further seasons.",
+      "website": "https://grass.io",
+      "airdrop_url": "https://grass.io"
+    },
+    {
+      "name": "Roam",
+      "sector": "DePIN",
+      "stage": "mainnet",
+      "grind_type": [
+        "onchain",
+        "points",
+        "hardware"
+      ],
+      "raised_usd": 50000000,
+      "backers": [
+        "polychain capital",
+        "hashkey",
+        "com2us"
+      ],
+      "no_token": false,
+      "mainnet_live": true,
+      "real_users": true,
+      "points_program": true,
+      "active_team": true,
+      "defillama_slug": null,
+      "notes": "ROAM live; points/check-in rewards ongoing across DePIN wifi network.",
+      "website": "https://www.roam.xyz",
+      "airdrop_url": "https://www.roam.xyz"
+    },
+    {
+      "name": "Hivemapper",
+      "sector": "DePIN",
+      "stage": "mainnet",
+      "grind_type": [
+        "onchain",
+        "hardware"
+      ],
+      "raised_usd": 30000000,
+      "backers": [
+        "multicoin capital",
+        "variant"
+      ],
+      "no_token": false,
+      "mainnet_live": true,
+      "real_users": true,
+      "points_program": false,
+      "active_team": true,
+      "defillama_slug": null,
+      "notes": "HONEY live; map contributions reward providers — supply-side, not typical farmer.",
+      "website": "https://hivemapper.com",
+      "airdrop_url": "https://hivemapper.com"
+    },
+    {
+      "name": "LayerZero",
+      "sector": "cross-chain infra",
+      "stage": "mainnet",
+      "grind_type": [
+        "onchain",
+        "bridge",
+        "stake"
+      ],
+      "raised_usd": 263000000,
+      "backers": [
+        "a16z",
+        "sequoia",
+        "binance labs",
+        "polychain capital"
+      ],
+      "no_token": false,
+      "mainnet_live": true,
+      "real_users": true,
+      "points_program": false,
+      "active_team": true,
+      "defillama_slug": "layerzero",
+      "notes": "ZRO live (first drop done). Staking RFP / second allocation rumors — watch.",
+      "website": "https://layerzero.network",
+      "airdrop_url": "https://layerzero.network"
+    },
+    {
+      "name": "Wormhole",
+      "sector": "cross-chain infra",
+      "stage": "mainnet",
+      "grind_type": [
+        "onchain",
+        "bridge"
+      ],
+      "raised_usd": 225000000,
+      "backers": [
+        "a16z",
+        "multicoin capital",
+        "binance labs"
+      ],
+      "no_token": false,
+      "mainnet_live": true,
+      "real_users": true,
+      "points_program": false,
+      "active_team": true,
+      "defillama_slug": "wormhole",
+      "notes": "W live; cross-chain power users may see future ecosystem incentives.",
+      "website": "https://wormhole.com",
+      "airdrop_url": "https://wormhole.com"
+    },
+    {
+      "name": "Scroll",
+      "sector": "zk L2",
+      "stage": "mainnet",
+      "grind_type": [
+        "onchain",
+        "bridge",
+        "points"
+      ],
+      "raised_usd": 80000000,
+      "backers": [
+        "polychain capital",
+        "binance labs",
+        "variant"
+      ],
+      "no_token": true,
+      "mainnet_live": true,
+      "real_users": true,
+      "points_program": true,
+      "active_team": true,
+      "defillama_slug": "scroll",
+      "notes": "Top zkEVM, active points/marks program, no token yet — strong grind candidate.",
+      "website": "https://scroll.io",
+      "airdrop_url": "https://scroll.io/marks"
+    },
+    {
+      "name": "Linea",
+      "sector": "zk L2",
+      "stage": "mainnet",
+      "grind_type": [
+        "onchain",
+        "bridge",
+        "points"
+      ],
+      "raised_usd": 0,
+      "backers": [
+        "consensys"
+      ],
+      "no_token": true,
+      "mainnet_live": true,
+      "real_users": true,
+      "points_program": true,
+      "active_team": true,
+      "defillama_slug": "linea",
+      "notes": "Consensys-funded zk L2, LXP points live, no token — high expectation.",
+      "website": "https://linea.build",
+      "airdrop_url": "https://linea.build"
+    },
+    {
+      "name": "ZkSync (era)",
+      "sector": "zk L2",
+      "stage": "mainnet",
+      "grind_type": [
+        "onchain",
+        "bridge"
+      ],
+      "raised_usd": 458000000,
+      "backers": [
+        "a16z",
+        "dragonfly",
+        "binance labs"
+      ],
+      "no_token": false,
+      "mainnet_live": true,
+      "real_users": true,
+      "points_program": false,
+      "active_team": true,
+      "defillama_slug": "zksync-era",
+      "notes": "ZK live (first drop done). Long-term ecosystem may reward continued usage.",
+      "website": "https://zksync.io",
+      "airdrop_url": "https://zksync.io"
+    },
+    {
+      "name": "Kaito",
+      "sector": "AI + crypto",
+      "stage": "mainnet",
+      "grind_type": [
+        "points",
+        "social",
+        "yaps"
+      ],
+      "raised_usd": 53000000,
+      "backers": [
+        "dragonfly",
+        "sequoia",
+        "polychain capital"
+      ],
+      "no_token": false,
+      "mainnet_live": true,
+      "real_users": true,
+      "points_program": true,
+      "active_team": true,
+      "defillama_slug": null,
+      "notes": "Yaps points live; KAITO launched but Yapper analytics still reward engagement.",
+      "website": "https://kaito.ai",
+      "airdrop_url": "https://yaps.kaito.ai"
+    },
+    {
+      "name": "Hyperliquid",
+      "sector": "perp DEX",
+      "stage": "mainnet",
+      "grind_type": [
+        "onchain",
+        "trade"
+      ],
+      "raised_usd": 0,
+      "backers": [
+        "founders fund"
+      ],
+      "no_token": false,
+      "mainnet_live": true,
+      "real_users": true,
+      "points_program": false,
+      "active_team": true,
+      "defillama_slug": "hyperliquid",
+      "notes": "HYPE live (massive drop). Bidding for ecosystem partner airdrops ongoing.",
+      "website": "https://hyperliquid.xyz",
+      "airdrop_url": "https://hyperliquid.xyz"
+    },
+    {
+      "name": "Paradex",
+      "sector": "perp DEX",
+      "stage": "mainnet",
+      "grind_type": [
+        "onchain",
+        "trade"
+      ],
+      "raised_usd": 0,
+      "backers": [
+        "jump crypto",
+        "wintermute"
+      ],
+      "no_token": true,
+      "mainnet_live": true,
+      "real_users": true,
+      "points_program": false,
+      "active_team": true,
+      "defillama_slug": "paradex",
+      "notes": "Starknet-based perp DEX, active traders, no token yet — watch closely.",
+      "website": "https://paradex.trade",
+      "airdrop_url": "https://paradex.trade"
+    },
+    {
+      "name": "Avail",
+      "sector": "DA / infra",
+      "stage": "mainnet",
+      "grind_type": [
+        "onchain",
+        "stake",
+        "points"
+      ],
+      "raised_usd": 75000000,
+      "backers": [
+        "polychain capital",
+        "variant",
+        "delphi"
+      ],
+      "no_token": false,
+      "mainnet_live": true,
+      "real_users": true,
+      "points_program": true,
+      "active_team": true,
+      "defillama_slug": "avail",
+      "notes": "AVAIL live (Unification drop done). Clash of Nodes / Season rewards may continue.",
+      "website": "https://availproject.org",
+      "airdrop_url": "https://www.availproject.org/clash-of-nodes"
+    },
+    {
+      "name": "Movement",
+      "sector": "L2 / Move",
+      "stage": "mainnet",
+      "grind_type": [
+        "onchain",
+        "bridge",
+        "points"
+      ],
+      "raised_usd": 41000000,
+      "backers": [
+        "polychain capital",
+        "coinbase ventures",
+        "binance labs"
+      ],
+      "no_token": false,
+      "mainnet_live": true,
+      "real_users": true,
+      "points_program": true,
+      "active_team": true,
+      "defillama_slug": "movement",
+      "notes": "MOVE live; points/quests may precede further ecosystem allocations.",
+      "website": "https://movementnetwork.xyz",
+      "airdrop_url": "https://movementnetwork.xyz"
+    },
+    {
+      "name": "Farcaster / Warpcast",
+      "sector": "consumer social",
+      "stage": "mainnet",
+      "grind_type": [
+        "onchain",
+        "social",
+        "points"
+      ],
+      "raised_usd": 150000000,
+      "backers": [
+        "a16z",
+        "paradigm",
+        "variant"
+      ],
+      "no_token": true,
+      "mainnet_live": true,
+      "real_users": true,
+      "points_program": true,
+      "active_team": true,
+      "defillama_slug": null,
+      "notes": "Major consumer app, Frames + channels, no token yet — strong candidate.",
+      "website": "https://warpcast.com",
+      "airdrop_url": "https://warpcast.com"
+    },
+    {
+      "name": "Bera / Berachain ecosystem",
+      "sector": "L1 / DeFi",
+      "stage": "mainnet",
+      "grind_type": [
+        "onchain",
+        "stake",
+        "points"
+      ],
+      "raised_usd": 142000000,
+      "backers": [
+        "polychain capital",
+        "binance labs"
+      ],
+      "no_token": false,
+      "mainnet_live": true,
+      "real_users": true,
+      "points_program": true,
+      "active_team": true,
+      "defillama_slug": "berachain",
+      "notes": "Ecosystem dApps (Boyco, Kodiak, Infrared) may run their own drops — farm ecosystem.",
+      "website": "https://berachain.com",
+      "airdrop_url": "https://berachain.com/boya"
+    },
+    {
+      "name": "Abstract",
+      "sector": "consumer L2",
+      "stage": "mainnet",
+      "grind_type": [
+        "onchain",
+        "bridge",
+        "points"
+      ],
+      "raised_usd": 11000000,
+      "backers": [
+        "founders fund",
+        "variant"
+      ],
+      "no_token": true,
+      "mainnet_live": true,
+      "real_users": true,
+      "points_program": true,
+      "active_team": true,
+      "defillama_slug": "abstract",
+      "notes": "Pudgy-backed consumer L2, XP live, no token — candidate but smaller raise.",
+      "website": "https://abstract.xyz",
+      "airdrop_url": "https://abstract.xyz"
+    },
+    {
+      "name": "Somnia",
+      "sector": "L1 / gaming",
+      "stage": "testnet",
+      "grind_type": [
+        "testnet",
+        "points"
+      ],
+      "raised_usd": 0,
+      "backers": [
+        "multicoin capital",
+        "dragonfly"
+      ],
+      "no_token": true,
+      "mainnet_live": false,
+      "real_users": true,
+      "points_program": true,
+      "active_team": true,
+      "defillama_slug": null,
+      "notes": "High-throughput L1 for gaming/social, active testnet + quests, no token.",
+      "website": "https://somnia.network",
+      "airdrop_url": "https://somnia.network"
+    },
+    {
+      "name": "OpenSea (OS2)",
+      "sector": "NFT marketplace",
+      "stage": "mainnet",
+      "grind_type": [
+        "onchain",
+        "trade"
+      ],
+      "raised_usd": 427000000,
+      "backers": [
+        "a16z",
+        "paradigm",
+        "coinbase ventures",
+        "sequoia"
+      ],
+      "no_token": true,
+      "mainnet_live": true,
+      "real_users": true,
+      "points_program": false,
+      "active_team": true,
+      "defillama_slug": null,
+      "notes": "Dominant NFT marketplace, OS2 launched, no token yet — widely expected.",
+      "website": "https://opensea.io",
+      "airdrop_url": "https://opensea.io"
+    }
+  ]
+}
