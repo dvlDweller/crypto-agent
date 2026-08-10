@@ -1,21 +1,4 @@
 {
-  "_comment": "Paste airdrop findings from RootData / CryptoRank here. Each entry is auto-scored by the 7-metric rubric and surfaced as a suggestion. Leave 'backers' empty if unknown, set has_token:true once a token launches. Example entry included below.",
-  "discoveries": [
-    {
-      "name": "ExampleProject",
-      "raised_usd": 30000000,
-      "backers": ["paradigm", "polychain capital"],
-      "has_token": false,
-      "stage": "testnet",
-      "sector": "AI + crypto",
-      "real_users": true,
-      "points_program": true,
-      "active_team": true,
-      "grind_type": ["testnet", "points"],
-      "defillama_slug": null,
-      "website": "https://example.com",
-      "airdrop_url": "https://example.com/airdrop",
-      "notes": "Found via RootData fundraising rank; strong VC, no token yet."
-    }
-  ]
+  "_comment": "Paste airdrop findings from RootData / CryptoRank here. Each entry is auto-scored by the 7-metric rubric and surfaced as a suggestion. Leave 'backers' empty if unknown, set has_token:true once a token launches. Fields: name, raised_usd, backers[], has_token, stage (testnet/mainnet), sector, real_users, points_program, active_team, grind_type[], website, airdrop_url, notes.",
+  "discoveries": []
 }
